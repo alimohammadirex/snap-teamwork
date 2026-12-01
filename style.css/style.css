@@ -1,0 +1,35 @@
+*{
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+body{
+    font-family: "Vazirmatn", sans-serif;
+}
+nav {
+    position: relative;
+}
+
+nav img {
+    position: absolute;
+    top: 38px;
+    right: 180px;
+    display: inline-block;
+}
+
+nav .a {
+    position: absolute;
+    top: 38px;
+    right: 300px;
+}
+
+nav .a li{
+    display: inline-block;
+}
+
+nav .a a {
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    margin-right: 25px;
+}
