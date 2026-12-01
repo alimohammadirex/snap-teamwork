@@ -53,3 +53,82 @@ nav .a a {
     border: 1px solid rgba(0, 0, 0, 0.173);
     border-radius: 10px;
 }
+
+
+
+.content {
+    position: relative;
+}
+
+.content img {
+    position: absolute;
+    top: 150px;
+    left: 180px;
+    width: 440px;
+    height: 300px;
+}
+
+.content h1 {
+    position: absolute;
+    top: 180px;
+    right: 180px;
+    width: 30%;
+}
+
+.content p{
+    position: absolute;
+    top: 300px;
+    right: 180px;
+    color: #686c79;
+}
+
+#sab{
+    height: 50px;
+    position: absolute;
+    right: 180px;
+    top: 360px;
+    text-decoration:none;
+    border-radius: 10px;
+    color: white;
+    background-color: #21aa58;
+    padding: 10px 12px ;
+}
+
+#sef{
+     height: 50px;
+    position: absolute;
+    right: 380px;
+    top: 360px;
+    text-decoration:none;
+    border-radius: 10px;
+    color: #21aa58;
+    background-color:white;
+    padding: 10px 12px ;
+    border: 1px solid #21aa58;
+}
+
+#p {
+    position: fixed;
+    top: 500px;
+    right: 180px;
+    font-size: 19px;
+}
+
+.box {
+    position: fixed;
+    top: 550px;
+    right: 180px;
+}
+.box a {
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+    margin-right: 20px;
+    width: 130px;
+    height: 96px;
+    padding: 0px 10px;
+}
+
+.box a:hover {
+    background-color: #686c790e;
+}
