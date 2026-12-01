@@ -33,3 +33,23 @@ nav .a a {
     color: black;
     margin-right: 25px;
 }
+.drop-down{
+    position: relative;
+}
+.drop-down-content {
+    display: none;
+    position: absolute;
+    width: 170px;
+    height: 130px;
+}
+
+.drop-down-content a {
+    display: block;
+    margin-top: 10px
+}
+
+.drop-down:hover .drop-down-content{
+    display: block;
+    border: 1px solid rgba(0, 0, 0, 0.173);
+    border-radius: 10px;
+}
